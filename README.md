@@ -17,19 +17,17 @@ The wisdom to choose, the skill to create.
 
 ### 🖱️ Featured Projects
 
-- **[Idea to Brief](https://github.com/Bb-02/idea-to-brief-skill)** — An AI Agent Skill that turns rough ideas into structured research tasks and helps AI investigate questions.
+- **[Idea to Brief](https://github.com/Bb-02/idea-to-brief-skill)** — An AI agent skill that turns rough ideas into structured research.
 - **[CaseCraft](https://github.com/Bb-02/CaseCraft)** — A C++ framework for generating and validating competitive programming test data.
 
 <br>
 
 ### 😘 Feedback & Contributions
 
-I'm always happy to hear new ideas, bug reports, and suggestions.<br>
-Feel free to **open an Issue** or **submit a Pull Request** on any of my projects.
+Ideas, issues, and pull requests are always welcome!<br>
+If you like what I build, a ⭐ is always appreciated!
 
-If you find something useful, consider giving it a ⭐!
-
-> 欢迎交流想法、提出 Issue 或贡献 PR。如果有项目对你有所帮助，也欢迎点个 Star 支持一下！
+> 欢迎交流想法、提出 Issue 或贡献 PR。如果喜欢我的作品，欢迎点个 Star 支持一下！
 
 
 <!--

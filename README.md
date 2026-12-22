@@ -1,29 +1,28 @@
 # :) ChengMaoMao ✨
 
-### Hi 👋, Welcome to my GitHub!
+### Hi, Welcome to my GitHub!
 
-I'm interested in **algorithms, software development, and open source**.
+I'm interested in **algorithms, software development, and open source**.<br>
+The wisdom to choose, the skill to create.
 
-I enjoy turning ideas into projects and making them better through feedback and collaboration.
-
-> 你好，欢迎来到我的 GitHub！<br>
-> 喜欢算法、软件开发和开源，希望有一天也能成为开源大佬。
+> 喜欢算法、软件开发和开源。\
+> 愿有取舍的智慧，亦有创造的本领。
 
 
-### 💻 What I Work With
+### 🔎 What I Work With
 
 - **Algorithms:** C++ · Competitive Programming<br>
 - **Open Source:** Building, experimenting, and contributing
 
 
-### 🚀 Featured Projects
+### 🖱️ Featured Projects
 
 - **[Idea to Brief](https://github.com/Bb-02/idea-to-brief-skill)** — An AI Agent Skill that turns rough ideas into structured research tasks and helps AI investigate questions.
 - **[CaseCraft](https://github.com/Bb-02/CaseCraft)** — A C++ framework for generating and validating competitive programming test data.
 
 <br>
 
-### 🤝 Feedback & Contributions
+### 😘 Feedback & Contributions
 
 I'm always happy to hear new ideas, bug reports, and suggestions.<br>
 Feel free to **open an Issue** or **submit a Pull Request** on any of my projects.
